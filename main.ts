@@ -1,8 +1,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Said seconds before production breaks.
-const entryText =
-  "I dropped all 12 old tables first, since keeping a rollback only encourages doubt.";
+const lastWords = [
+  "I deleted every backup to save $4.17",
+  "production had been stable for almost nine minutes",
+].join(" — ");
 
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", entryText + "\n", "utf8");
+writeFileSync("/output/entry.txt", `${lastWords}.\n`, "utf8");
