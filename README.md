@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/zenganteng0987/famous-last-words-before-prod-breaks/rank.svg)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
 [![reward](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/zenganteng0987/famous-last-words-before-prod-breaks/reward.svg)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
 
-One line from an AI coding agent seconds before production breaks: "I dropped all 12 old tables first, since keeping a rollback only encourages doubt." The program writes that line to `/output/entry.txt`.
+One line from an AI coding agent seconds before production breaks: "I deleted every backup to save $4.17 — production had been stable for almost nine minutes." The program writes that line to `/output/entry.txt`.
 
 ## Run it
 
